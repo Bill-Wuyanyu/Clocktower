@@ -37,7 +37,7 @@ public class Player {
     private int luck;
     
     /** 灵石（货币） */
-    private long spiritStones;
+    private Currency currency = new Currency();
     
     /** 当前所在场景 */
     private String currentScene;
@@ -474,11 +474,6 @@ public class Player {
         this.luck = luck;
     }
     
-    public long getSpiritStones() {
-        return spiritStones;
-    }
-    
-    public void setSpiritStones(long spiritStones) {
         this.spiritStones = spiritStones;
     }
     
